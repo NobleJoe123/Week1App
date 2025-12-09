@@ -1,4 +1,8 @@
 <resources>
     <string name="app_name">Week1App</string>
     <string name="hello_android_dev">Hello, Android Dev!</string>
+    <string name="counter_button_text">Click Me</string>
+    <string name="hello_text">Hello Dev!</string>
+    <string name="click_me">Click Me!</string>
+
 </resources>
